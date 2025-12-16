@@ -18,7 +18,7 @@ in jour package.json put
 "expo-location": "github:issepela/my-expo-location#v19.0.7"
 
 
-# ORIGINAL EXAPI documentation
+# ORIGINAL EXPO documentation
 
 Allows reading geolocation information from the device. Your app can poll for the current location or subscribe to location update events.
 
