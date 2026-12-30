@@ -1,6 +1,7 @@
 This is a small variation of expo-location that gives the height above the ellipsoid WGS84 also on Android an on iOS
 
 Version `v19.0.8` adapts the Android source to Expo SDK 58's native APIs.
+Version `v19.0.9` does the same for iOS (`promise.legacyResolver` in the permission helpers).
 
 on swift - iOS the logic is:
     if #available(iOS 15.0, *) {
@@ -29,7 +30,7 @@ For bare React Native projects, you must ensure that you have [installed and con
 ### Add the package to your npm dependencies
 
 ```
-npm install "expo-location@github:issepela/my-expo-location#v19.0.8"
+npm install "expo-location@github:issepela/my-expo-location#v19.0.9"
 ```
 
 ### Configure for Android
